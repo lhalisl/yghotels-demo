@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="YG Hotels — trusted stays, catering, VIP transfer and visa support in Makkah.">
+  <meta name="theme-color" content="#231F20">
+  <title>YG Hotels | Stay closer to what matters</title>
+  <link rel="icon" href="assets/images/yg-hotels-logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-en="Skip to content" data-ar="انتقل إلى المحتوى">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="hero home-hero" aria-labelledby="hero-title">
+      <img class="hero-media" src="assets/images/ramada-exterior-hero.webp" srcset="assets/images/ramada-exterior-hero-1280.webp 1280w, assets/images/ramada-exterior-hero-1920.webp 1920w, assets/images/ramada-exterior-hero.webp 2528w" sizes="100vw" alt="Ramada by Wyndham Makkah Zad AlRawda exterior" width="2528" height="1688" fetchpriority="high" decoding="async">
+      <div class="hero-shade"></div>
+      <div class="container hero-shell">
+        <div class="hero-content reveal">
+          <p class="eyebrow light" data-en="Hospitality in Makkah" data-ar="ضيافة في مكة المكرمة">Hospitality in Makkah</p>
+          <h1 id="hero-title" data-en="Stay closer to what matters." data-ar="إقامة أقرب إلى ما يهمك.">Stay closer to what matters.</h1>
+          <p class="hero-lead" data-en="Thoughtful stays, generous service and local support for every step of your journey." data-ar="إقامة مدروسة، وخدمة كريمة، ودعم محلي في كل خطوة من رحلتك.">Thoughtful stays, generous service and local support for every step of your journey.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#availability" data-availability-trigger data-en="Check availability" data-ar="تحقق من التوفر">Check availability</a>
+            <a class="hero-secondary-link" href="hotel-ramada.html" data-en="Explore our hotel" data-ar="استكشف فندقنا">Explore our hotel</a>
+          </div>
+        </div>
+        <nav class="hero-services reveal" aria-labelledby="hero-services-title">
+          <span class="visually-hidden" id="hero-services-title" data-en="YG Hotels services" data-ar="خدمات فنادق YG">YG Hotels services</span>
+          <a class="hero-service-link" href="hotels.html">
+            <svg class="hero-service-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 21V4h12v17M3 21h18M9 8h.01M15 8h.01M9 12h.01M15 12h.01M10 21v-5h4v5M9 4V2.75h6V4"/>
+            </svg>
+            <span data-en="Hotels" data-ar="الفنادق">Hotels</span>
+          </a>
+          <a class="hero-service-link" href="catering.html">
+            <svg class="hero-service-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 17h18M5 17a7 7 0 0 1 14 0M12 10V8M10 8h4M4 21h16"/>
+            </svg>
+            <span data-en="Catering" data-ar="الإعاشة">Catering</span>
+          </a>
+          <a class="hero-service-link" href="contact.html?interest=vip-transfer#contact-form">
+            <svg class="hero-service-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m5 16 1.5-5h11l1.5 5M4 16h16v5H4zM7 21v1M17 21v1M7.5 18.5h.01M16.5 18.5h.01M8 11l1-3h6l1 3"/>
+            </svg>
+            <span data-en="VIP Transfer" data-ar="النقل الخاص">VIP Transfer</span>
+          </a>
+          <a class="hero-service-link" href="contact.html?interest=visa-support#contact-form">
+            <svg class="hero-service-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="3" width="14" height="18" rx="1"/>
+              <circle cx="12" cy="11" r="3"/>
+              <path d="M9 11h6M12 8c.8.85 1.2 1.85 1.2 3S12.8 13.15 12 14M12 8c-.8.85-1.2 1.85-1.2 3s.4 2.15 1.2 3M8 17h8"/>
+            </svg>
+            <span data-en="Visa Support" data-ar="دعم التأشيرات">Visa Support</span>
+          </a>
+        </nav>
+        <aside class="hero-booking reveal" id="availability" aria-labelledby="availability-title">
+          <form class="availability-panel" id="availability-form" novalidate>
+            <div class="availability-intro">
+              <h2 id="availability-title" data-en="Check room availability" data-ar="تحقق من توفر الغرف">Check room availability</h2>
+            </div>
+            <label><span data-en="Hotel" data-ar="الفندق">Hotel</span><select name="hotel"><option>Ramada by Wyndham Makkah Zad AlRawda</option></select></label>
+            <label><span data-en="Arrival" data-ar="الوصول">Arrival</span><input type="date" name="arrival" required></label>
+            <label><span data-en="Departure" data-ar="المغادرة">Departure</span><input type="date" name="departure" required></label>
+            <label><span data-en="Room" data-ar="الغرفة">Room</span><select name="room"><option value="king" data-en="King room" data-ar="غرفة كينغ">King room</option><option value="triple" data-en="Triple room" data-ar="غرفة ثلاثية">Triple room</option></select></label>
+            <button class="button button-dark availability-submit" type="submit"><span data-en="Search" data-ar="بحث">Search</span><span aria-hidden="true">→</span></button>
+            <p class="availability-note" id="availability-note" data-en="Check dates, then confirm with our team." data-ar="تحقق من التواريخ، ثم أكّد مع فريقنا.">Check dates, then confirm with our team.</p>
+            <div class="availability-result" id="availability-result" role="status" aria-live="polite" aria-atomic="true"></div>
+          </form>
+        </aside>
+      </div>
+      <div class="hero-caption" data-en="Ramada by Wyndham Makkah Zad AlRawda, Makkah" data-ar="رامادا من ويندهام مكة زاد الروضة، مكة المكرمة">Ramada by Wyndham Makkah Zad AlRawda, Makkah</div>
+    </section>
+
+    <section class="section intro-section">
+      <div class="container split-intro reveal">
+        <div>
+          <p class="eyebrow" data-en="YG Hotels" data-ar="فنادق YG">YG Hotels</p>
+          <h2 data-en="A reassuring welcome, from arrival to departure." data-ar="ترحيب يمنحك الطمأنينة، من الوصول حتى المغادرة.">A reassuring welcome, from arrival to departure.</h2>
+        </div>
+        <div class="intro-copy">
+          <p data-en="We bring accommodation, catering, VIP transfer and visa assistance together through one dependable local team. Whether you travel alone, with family or as a group, our role is to make your time in Makkah feel considered and uncomplicated." data-ar="نجمع الإقامة وخدمات الإعاشة والنقل الخاص والمساعدة في التأشيرات من خلال فريق محلي موثوق. سواء كنت تسافر منفرداً أو مع العائلة أو ضمن مجموعة، نحرص على أن تكون إقامتك في مكة منظمة ومريحة.">We bring accommodation, catering, VIP transfer and visa assistance together through one dependable local team. Whether you travel alone, with family or as a group, our role is to make your time in Makkah feel considered and uncomplicated.</p>
+          <a class="text-link" href="about.html"><span data-en="Our story" data-ar="قصتنا">Our story</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="container service-strip reveal">
+        <div><span class="service-number">01</span><strong data-en="Hotels" data-ar="الفنادق">Hotels</strong><small data-en="Selected stays in Makkah" data-ar="إقامات مختارة في مكة">Selected stays in Makkah</small></div>
+        <div><span class="service-number">02</span><strong data-en="Catering" data-ar="الإعاشة">Catering</strong><small data-en="For groups and occasions" data-ar="للمجموعات والمناسبات">For groups and occasions</small></div>
+        <div><span class="service-number">03</span><strong data-en="VIP Transfer" data-ar="النقل الخاص">VIP Transfer</strong><small data-en="Comfortable local journeys" data-ar="تنقلات محلية مريحة">Comfortable local journeys</small></div>
+        <div><span class="service-number">04</span><strong data-en="Visa Support" data-ar="دعم التأشيرات">Visa Support</strong><small data-en="Guidance when you need it" data-ar="إرشاد عند الحاجة">Guidance when you need it</small></div>
+      </div>
+    </section>
+
+    <section class="section featured-hotel section-dark" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-heading light reveal">
+          <div><p class="eyebrow light" data-en="Featured stay" data-ar="إقامة مميزة">Featured stay</p><h2 id="featured-title" data-en="Comfort, calm and room to settle in." data-ar="راحة وهدوء ومساحة تمنحك الاستقرار.">Comfort, calm and room to settle in.</h2></div>
+          <a class="text-link light-link" href="hotels.html"><span data-en="View all hotels" data-ar="عرض جميع الفنادق">View all hotels</span><span aria-hidden="true">→</span></a>
+        </div>
+        <article class="hotel-feature reveal">
+          <a class="hotel-image-link" href="hotel-ramada.html"><img src="assets/images/ramada-lobby.jpeg" alt="Warm contemporary lobby at Ramada by Wyndham Makkah Zad AlRawda" width="1280" height="853" loading="lazy"></a>
+          <div class="hotel-feature-copy">
+            <p class="hotel-location" data-en="Makkah · Saudi Arabia" data-ar="مكة المكرمة · المملكة العربية السعودية">Makkah · Saudi Arabia</p>
+            <h3>Ramada by Wyndham<br>Makkah Zad AlRawda</h3>
+            <p data-en="A polished city stay with welcoming shared spaces, flexible room choices and services designed for families and groups." data-ar="إقامة راقية في المدينة مع مساحات مشتركة مرحبة، وخيارات غرف مرنة، وخدمات مصممة للعائلات والمجموعات.">A polished city stay with welcoming shared spaces, flexible room choices and services designed for families and groups.</p>
+            <ul class="amenity-list"><li data-en="Family rooms" data-ar="غرف عائلية">Family rooms</li><li data-en="Restaurant" data-ar="مطعم">Restaurant</li><li data-en="Prayer hall" data-ar="مصلى">Prayer hall</li></ul>
+            <a class="button button-primary" href="hotel-ramada.html" data-en="View hotel" data-ar="عرض الفندق">View hotel</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section catering-preview">
+      <div class="container catering-grid reveal">
+        <div class="catering-copy">
+          <p class="eyebrow" data-en="Catering by YG" data-ar="إعاشة من YG">Catering by YG</p>
+          <h2 data-en="Well served, however many are at the table." data-ar="خدمة متقنة، مهما كان عدد الضيوف.">Well served, however many are at the table.</h2>
+          <p data-en="From daily group meals to private gatherings, we coordinate menus, timing and service with the same care we bring to every stay." data-ar="من الوجبات اليومية للمجموعات إلى اللقاءات الخاصة، ننسق القوائم والمواعيد والخدمة بالعناية نفسها التي نقدمها في كل إقامة.">From daily group meals to private gatherings, we coordinate menus, timing and service with the same care we bring to every stay.</p>
+          <a class="button button-outline" href="catering.html" data-en="Explore catering" data-ar="استكشف خدمات الإعاشة">Explore catering</a>
+        </div>
+        <figure class="catering-image"><img src="assets/images/ramada-restaurant.jpeg" alt="Dining room and buffet prepared for guests" width="1280" height="853" loading="lazy"><figcaption data-en="Flexible service for families, groups and events" data-ar="خدمة مرنة للعائلات والمجموعات والمناسبات">Flexible service for families, groups and events</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section journey-cta section-gold">
+      <div class="container cta-grid reveal">
+        <p class="eyebrow" data-en="Start your journey" data-ar="ابدأ رحلتك">Start your journey</p>
+        <h2 data-en="Tell us what you need. We will take care of the details." data-ar="أخبرنا بما تحتاجه، وسنتولى التفاصيل.">Tell us what you need. We will take care of the details.</h2>
+        <div><a class="button button-dark" href="https://wa.me/966561233535" target="_blank" rel="noopener" data-en="Talk to us on WhatsApp" data-ar="تواصل معنا عبر واتساب">Talk to us on WhatsApp</a><p data-en="Usually replies during local business hours." data-ar="نرد عادة خلال ساعات العمل المحلية.">Usually replies during local business hours.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <div id="mobile-contact"></div>
+</body>
+</html>

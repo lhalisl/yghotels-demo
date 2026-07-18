@@ -1,0 +1,239 @@
+--- PAGE 1 ---\nPROJE TEKLİFİ
+ Otel ve Catering
+Tanıtım Web Sitesi
+ Çoklu otel, oda uygunluğu ve içerik yönetim paneli
+ İNGİLİZCE + ARAPÇA
+Müşteri
+Teklifi hazırlayan
+Muhammed Halis Sezgin
+Teklif tarihi
+18 Temmuz 2026
+Geçerlilik
+15 gün - 2 Ağustos 2026 tarihine kadar
+\n\n--- PAGE 2 ---\nWEB SITESI PROJE TEKLIFI
+TKL-2026-0718-01  |  Sayfa 2
+1. Proje Özeti
+Bu teklif; otelcilik ve catering alanlarında faaliyet gösteren işletmenin hizmetlerini dijital ortamda profesyonel
+biçimde tanıtacak, ziyaretçilerin otel ve oda seçeneklerini inceleyerek uygunluk durumunu görebileceği ve son
+adımda telefon veya WhatsApp üzerinden işletmeyle iletişime geçebileceği web sitesinin tasarım, geliştirme ve
+yayına alma çalışmalarını kapsar.
+İşletme sahibi; yönetim paneli üzerinden otelleri, oda tiplerini, görselleri, kampanyaları, ana sayfa manşetlerini ve
+oda uygunluklarını teknik bilgi gerektirmeden yönetebilecektir.
+Teklifin temel çerçevesi
+En fazla 5 otel, en fazla 20 oda tipi, İngilizce ve Arapça olmak üzere 2 dil, oda tipi ve tarih aralığı bazında manuel
+uygunluk yönetimi, 3 genel revizyon turu ve 5 küçük tasarım revizyonu.
+2. Teslim Edilecek Ana Bileşenler
+Bileşen
+Kapsam
+Kurumsal web sitesi
+Otel ve catering hizmetlerinin mobil uyumlu, hızlı ve profesyonel sunumu
+Otel ve oda kataloğu
+En fazla 5 otel ve toplam en fazla 20 oda tipinin detay sayfaları
+Uygunluk gösterimi
+Oda tipi ve tarih aralığı bazında manuel uygun / dolu durum yönetimi
+Yönetim paneli
+Otel, oda, kampanya, manşet, galeri ve uygunluk içeriklerinin yönetimi
+Çok dilli yapı
+İngilizce ve Arapça; Arapça için sağdan sola (RTL) arayüz desteği
+İletişim dönüşümü
+Telefon ve WhatsApp yönlendirmeleriyle satış ekibine doğrudan ulaşım
+\n\n--- PAGE 3 ---\nWEB SITESI PROJE TEKLIFI
+TKL-2026-0718-01  |  Sayfa 3
+3. Fonksiyonel Kapsam
+3.1 Ziyaretçi Tarafı
+•
+Ana sayfa, işletme tanıtımı, öne çıkan oteller, kampanyalar ve catering hizmetleri.
+•
+Otel listeleme ve otel detay sayfaları; açıklama, konum, olanaklar, görseller ve video bağlantıları.
+•
+Oda tipi listeleme ve detay sayfaları; kapasite, özellikler, galeri ve uygunluk bilgisi.
+•
+Tarih aralığına göre manuel girilmiş uygun / dolu durumunun ziyaretçiye gösterilmesi.
+•
+Catering hizmetleri, hizmet kategorileri, galeri ve iletişim yönlendirmeleri.
+•
+Kampanya ve duyuru alanları; aktiflik tarihi ve öne çıkarma seçeneği.
+•
+Telefon araması ve WhatsApp görüşmesi başlatan aksiyon düğmeleri.
+•
+İletişim bilgileri, sosyal medya bağlantıları ve Google Harita gösterimi.
+3.2 Yönetim Paneli
+•
+Güvenli yönetici girişi ve tek yönetici hesabı.
+•
+Otel ekleme, düzenleme, yayından kaldırma ve silme.
+•
+Oda tipi ekleme, düzenleme, sıralama ve aktif/pasif yapma.
+•
+Oda tipi bazında belirli tarih aralıklarını uygun veya dolu olarak işaretleme.
+•
+Görsel yükleme, galeri sıralama ve harici video bağlantısı ekleme.
+•
+Ana sayfa manşeti, kampanya ve duyuru yönetimi.
+•
+Catering hizmet içeriklerinin ve galerilerinin yönetimi.
+•
+İngilizce ve Arapça içerik alanlarının ayrı ayrı düzenlenmesi.
+3.3 Dil ve Arapça RTL Desteği
+Web sitesi yalnızca İngilizce ve Arapça dillerinde yayınlanacaktır. Arapça görünüm; metin yönü, menü yerleşimi,
+hizalama, ikon yönleri ve mobil arayüz dahil olmak üzere sağdan sola (RTL) kullanıma uyarlanacaktır.
+İçerik ve çeviri sorumluluğu
+İngilizce ve Arapça metinler müşteri tarafından sağlanır veya müşteri tarafından yazılı olarak onaylanır.
+Otomatik/AI destekli çevirilerin doğruluğu, terminolojisi ve hukuki uygunluğu müşteri onayına tabidir. Çeviri
+hizmeti proje bedeline dahil değildir.
+\n\n--- PAGE 4 ---\nWEB SITESI PROJE TEKLIFI
+TKL-2026-0718-01  |  Sayfa 4
+4. Tasarım ve Teknik Teslimatlar
+4.1 Tasarım
+•
+İşletmenin marka algısına uygun, modern ve konaklama odaklı kullanıcı arayüzü.
+•
+Masaüstü, tablet ve telefon ekranlarına uyumlu responsive tasarım.
+•
+Otel ve oda görsellerini öne çıkaran galeri yapısı.
+•
+İngilizce soldan sağa (LTR), Arapça sağdan sola (RTL) tasarım davranışı.
+•
+Erişilebilir kontrast, okunabilir yazı tipi ve belirgin iletişim çağrıları.
+4.2 Teknik Altyapı
+•
+Modern web uygulaması altyapısı, güvenli veritabanı ve yönetici kimlik doğrulaması.
+•
+Temel performans optimizasyonları, görsel boyutlandırma ve önbellekleme.
+•
+SSL/HTTPS uyumlu yayın kurulumu.
+•
+Temel teknik SEO: sayfa başlıkları, açıklamalar, okunabilir adresler, site haritası ve dil etiketleri.
+•
+Google Analytics kurulumu için hazır entegrasyon alanı; hesap erişimi müşteri tarafından sağlanır.
+•
+Kaynak kodun proje tamamlandığında müşteriye teslimi.
+4.3 Kabul Kriterleri
+Kontrol
+Kabul ölçütü
+Görsel uyum
+Güncel Chrome, Edge ve Safari tarayıcılarında temel sayfaların düzgün görüntülenmesi
+Mobil kullanım
+Telefon ve tablet ekranlarında menü, galeri ve iletişim aksiyonlarının çalışması
+Yönetim
+Otel, oda tipi, kampanya ve uygunluk içeriklerinin panelden güncellenebilmesi
+Dil
+İngilizce ve Arapça içeriklerin ayrı yönetilmesi ve Arapça RTL görünümün çalışması
+İletişim
+Telefon ve WhatsApp yönlendirmelerinin tanımlanan numaraya ulaşması
+\n\n--- PAGE 5 ---\nWEB SITESI PROJE TEKLIFI
+TKL-2026-0718-01  |  Sayfa 5
+5. Proje Takvimi ve Çalışma Süreci
+Tahmini teslim süresi, başlangıç ödemesinin alınması ve gerekli içerik/erişimlerin teslim edilmesinden itibaren
+4-6 haftadır. Müşteri geri bildirimleri veya içerik teslimlerindeki gecikmeler proje takvimine aynı ölçüde eklenir.
+No
+Aşama
+Zaman
+Çıktı
+1
+Keşif ve içerik planı
+1. hafta
+Sayfa yapısı, içerik listesi ve teknik plan
+2
+Tasarım yönü
+1-2. hafta
+Ana sayfa ve temel arayüz yaklaşımının onayı
+3
+Web sitesi geliştirme
+2-4. hafta
+Ziyaretçi sayfaları ve çok dilli yapı
+4
+Yönetim paneli
+3-5. hafta
+İçerik, otel, oda ve uygunluk yönetimi
+5
+Test ve revizyon
+5-6. hafta
+Cihaz, dil, panel ve içerik kontrolleri
+6
+Yayın ve devir
+6. hafta
+Canlıya alma, kısa kullanım aktarımı ve teslim
+6. Revizyon Hakları
+Genel revizyon turu: En fazla 3 tur. Her turda müşteri geri bildirimleri tek bir toplu liste halinde iletilir. Sayfa
+düzeni, içerik hiyerarşisi ve onaylanmış tasarım yaklaşımındaki makul düzenlemeleri kapsar.
+Küçük tasarım revizyonu: En fazla 5 adet. Renk tonu, boşluk, yazı boyutu, buton görünümü, tekil görsel
+değişimi veya benzeri sınırlı görsel dokunuşları kapsar.
+Kapsam değişikliği: Yeni sayfa türü, yeni modül, rezervasyon/ödeme sistemi, yeni entegrasyon, veri modeli
+değişikliği veya onaylı tasarımın yeniden yapılması revizyon sayılmaz; ayrıca tekliflendirilir.
+Revizyon yönetimi
+Dağınık ve parça parça gönderilen geri bildirimler, aynı revizyon turunun devamı sayılır. Onaylanan aşamaya geri
+dönülmesini gerektiren değişiklikler ek süre ve ücret doğurabilir.
+\n\n--- PAGE 6 ---\nWEB SITESI PROJE TEKLIFI
+TKL-2026-0718-01  |  Sayfa 6
+7. Kapsam ve Ticari Şartlar
+Kapsam özeti
+Toplam proje bedeli
+En fazla 5 otel ve toplam 20 oda tipi; İngilizce ve Arapça dil desteği; Arapça RTL arayüz;
+oda tipi/tarih aralığı bazında manuel uygunluk; yönetim paneli; kampanya, manşet, galeri ve
+catering içerik yönetimi; 3 genel revizyon turu ve 5 küçük tasarım revizyonu.
+1.650 USD
+7.1 Ödeme Planı
+Ödeme aşaması
+Tutar
+Başlangıç ödemesi
+%40 - 660 USD
+Çalışan demo onayı
+%30 - 495 USD
+Yayın öncesi son ödeme
+%30 - 495 USD
+Ödeme para birimi: Ödemeler USD olarak veya ödeme günündeki taraflarca mutabık kalınan kur üzerinden TL
+karşılığıyla yapılır.
+Vergiler: Varsa KDV, stopaj, fatura/serbest meslek makbuzu kaynaklı vergiler ve banka transfer masrafları proje
+bedeline dahil değildir.
+Yayın sonrası destek: Canlıya alımdan itibaren 30 gün boyunca kapsam dahilindeki yazılım hatalarının ücretsiz
+düzeltilmesini kapsar. Yeni özellik, içerik girişi ve tasarım değişiklikleri ayrıca ücretlendirilir.
+Hesap ve sahiplik: Alan adı, hosting, veritabanı ve üçüncü taraf servis hesaplarının mümkün olduğunca müşteri
+adına açılması önerilir. Son ödeme sonrasında proje kaynak kodu müşteriye teslim edilir.
+8. Kapsam Dışı İşler
+•
+Online rezervasyon, kapora/ödeme alma, fiyat hesaplama veya rezervasyon onay sistemi.
+•
+Booking.com, Expedia, Airbnb, channel manager, PMS, CRM veya muhasebe sistemi entegrasyonu.
+•
+Her fiziksel odanın ayrı stok takibi, kalan oda adedi, dinamik fiyatlandırma veya otomatik müsaitlik
+senkronizasyonu.
+•
+İngilizce/Arapça çeviri hizmeti, profesyonel metin yazarlığı ve hukuki metin hazırlama.
+•
+Fotoğraf/video çekimi, kurgu, logo veya kurumsal kimlik tasarımı.
+•
+Alan adı, hosting, kurumsal e-posta, ücretli eklenti, SMS, WhatsApp API veya diğer üçüncü taraf servis
+ücretleri.
+•
+Sürekli bakım, sınırsız destek, düzenli içerik girişi ve reklam/SEO danışmanlığı.
+\n\n--- PAGE 7 ---\nWEB SITESI PROJE TEKLIFI
+TKL-2026-0718-01  |  Sayfa 7
+9. Müşteri Sorumlulukları
+•
+Logo, iletişim bilgileri, otel/oda özellikleri, görseller, video bağlantıları ve diğer içerikleri zamanında
+sağlamak.
+•
+İngilizce ve Arapça metinlerin doğruluğunu, terminolojisini ve yayımlanabilirliğini onaylamak.
+•
+Geri bildirimleri her revizyon turunda tek ve açık bir listede iletmek.
+•
+Alan adı, hosting ve gerekli üçüncü taraf hesaplarına erişim sağlamak veya hesapların açılması için gerekli
+bilgileri paylaşmak.
+•
+Yayımlanacak görsel, video, marka ve metinlerin kullanım haklarına sahip olmak.
+•
+KVKK, çerez politikası, gizlilik metni ve benzeri hukuki içerikleri sağlamak/onaylamak.
+10. Teklifin Kabulü
+Bu teklif 2 Ağustos 2026 tarihine kadar geçerlidir. Teklifin yazılı olarak kabul edilmesi ve başlangıç ödemesinin
+tamamlanmasıyla proje takvimi başlatılır. Tarafların ayrıca hizmet sözleşmesi imzalaması önerilir.
+MÜŞTERİ / İŞLETME
+HİZMET SAĞLAYICI
+Ad / Ünvan:
+Ad / Ünvan:
+Tarih:
+Tarih:
+İmza:
+İmza:
+ Teşekkür ederiz.
+ Bu teklif, kapsam ve ticari koşulların karşılıklı değerlendirilmesi için hazırlanmıştır.

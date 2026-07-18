@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-18T17:55:48.8397994+03:00",
+  "title": "Design System: YG Hotels",
+  "extensions": {
+    "colorMeta": {
+      "heritage-brass": {
+        "role": "primary",
+        "displayName": "Heritage Brass",
+        "canonical": "oklch(49% 0.072 88)",
+        "tonalRamp": ["oklch(15% 0.025 85)", "oklch(27% 0.045 85)", "oklch(39% 0.062 85)", "oklch(51% 0.075 85)", "oklch(63% 0.068 85)", "oklch(75% 0.052 85)", "oklch(87% 0.030 85)", "oklch(95% 0.012 85)"]
+      },
+      "deep-brass": {
+        "role": "primary",
+        "displayName": "Deep Brass",
+        "canonical": "oklch(43% 0.064 88)",
+        "tonalRamp": ["oklch(15% 0.022 85)", "oklch(27% 0.040 85)", "oklch(39% 0.058 85)", "oklch(51% 0.066 85)", "oklch(63% 0.060 85)", "oklch(75% 0.046 85)", "oklch(87% 0.027 85)", "oklch(95% 0.010 85)"]
+      },
+      "quiet-gold": {
+        "role": "secondary",
+        "displayName": "Quiet Gold",
+        "canonical": "oklch(80% 0.068 85)",
+        "tonalRamp": ["oklch(15% 0.022 85)", "oklch(27% 0.040 85)", "oklch(39% 0.055 85)", "oklch(51% 0.068 85)", "oklch(63% 0.068 85)", "oklch(75% 0.064 85)", "oklch(87% 0.038 85)", "oklch(95% 0.014 85)"]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "oklch(25% 0.006 20)",
+        "tonalRamp": ["oklch(15% 0.005 70)", "oklch(27% 0.007 70)", "oklch(39% 0.008 70)", "oklch(51% 0.009 70)", "oklch(63% 0.008 70)", "oklch(75% 0.006 70)", "oklch(87% 0.004 70)", "oklch(95% 0.002 70)"]
+      },
+      "ivory-linen": {
+        "role": "neutral",
+        "displayName": "Ivory Linen",
+        "canonical": "oklch(97% 0.010 82)",
+        "tonalRamp": ["oklch(15% 0.010 82)", "oklch(27% 0.012 82)", "oklch(39% 0.014 82)", "oklch(51% 0.015 82)", "oklch(63% 0.014 82)", "oklch(75% 0.013 82)", "oklch(87% 0.011 82)", "oklch(95% 0.010 82)"]
+      },
+      "service-white": {
+        "role": "neutral",
+        "displayName": "Service White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": ["oklch(15% 0 0)", "oklch(27% 0 0)", "oklch(39% 0 0)", "oklch(51% 0 0)", "oklch(63% 0 0)", "oklch(75% 0 0)", "oklch(87% 0 0)", "oklch(100% 0 0)"]
+      },
+      "muted-stone": {
+        "role": "neutral",
+        "displayName": "Muted Stone",
+        "canonical": "oklch(52% 0.012 70)",
+        "tonalRamp": ["oklch(15% 0.006 70)", "oklch(27% 0.009 70)", "oklch(39% 0.012 70)", "oklch(51% 0.012 70)", "oklch(63% 0.010 70)", "oklch(75% 0.008 70)", "oklch(87% 0.005 70)", "oklch(95% 0.003 70)"]
+      },
+      "linen-rule": {
+        "role": "neutral",
+        "displayName": "Linen Rule",
+        "canonical": "oklch(87% 0.017 82)",
+        "tonalRamp": ["oklch(15% 0.008 82)", "oklch(27% 0.011 82)", "oklch(39% 0.014 82)", "oklch(51% 0.017 82)", "oklch(63% 0.017 82)", "oklch(75% 0.016 82)", "oklch(87% 0.013 82)", "oklch(95% 0.006 82)"]
+      },
+      "available-green": {
+        "role": "tertiary",
+        "displayName": "Available Green",
+        "canonical": "oklch(48% 0.095 155)",
+        "tonalRamp": ["oklch(15% 0.028 155)", "oklch(27% 0.052 155)", "oklch(39% 0.078 155)", "oklch(51% 0.095 155)", "oklch(63% 0.084 155)", "oklch(75% 0.062 155)", "oklch(87% 0.036 155)", "oklch(95% 0.014 155)"]
+      },
+      "unavailable-russet": {
+        "role": "tertiary",
+        "displayName": "Unavailable Russet",
+        "canonical": "oklch(49% 0.130 28)",
+        "tonalRamp": ["oklch(15% 0.038 28)", "oklch(27% 0.072 28)", "oklch(39% 0.108 28)", "oklch(51% 0.130 28)", "oklch(63% 0.112 28)", "oklch(75% 0.080 28)", "oklch(87% 0.045 28)", "oklch(95% 0.017 28)"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Journey Display", "purpose": "One decisive hero statement per page." },
+      "headline": { "displayName": "Section Headline", "purpose": "Major narrative turns and page introductions." },
+      "title": { "displayName": "Hospitality Title", "purpose": "Hotels, rooms, services, and component headings." },
+      "body": { "displayName": "Calm Reading", "purpose": "Explanatory content capped at 70 characters per line." },
+      "label": { "displayName": "Orientation Label", "purpose": "Short navigation and contextual metadata only." },
+      "arabic": { "displayName": "Arabic Reading", "purpose": "Equivalent RTL hierarchy with natural tracking." }
+    },
+    "shadows": [
+      { "name": "conversion-lift", "value": "0 24px 70px rgba(35, 31, 32, 0.13)", "purpose": "Detaches the desktop availability panel from the hero boundary." },
+      { "name": "navigation-lift", "value": "0 10px 35px rgba(35, 31, 32, 0.07)", "purpose": "Separates sticky light navigation from scrolling content." },
+      { "name": "mobile-action-lift", "value": "0 12px 35px rgba(0, 0, 0, 0.30)", "purpose": "Keeps the fixed mobile contact bar legible over page content." }
+    ],
+    "motion": [
+      { "name": "ease-architectural", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Default ease-out curve for reveals, image scaling, and button movement." },
+      { "name": "state-fast", "value": "220ms ease", "purpose": "Color, border, and short interactive state transitions." },
+      { "name": "reveal-standard", "value": "750ms cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Measured entrance for major narrative groups." }
+    ],
+    "breakpoints": [
+      { "name": "compact", "value": "430px" },
+      { "name": "mobile", "value": "760px" },
+      { "name": "navigation-collapse", "value": "1050px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main conversion action on light, dark, or photographic surfaces.",
+      "html": "<button class=\"ds-btn-primary\">CHECK AVAILABILITY</button>",
+      "css": ".ds-btn-primary { min-height: 50px; padding: 12px 25px; border: 1px solid transparent; border-radius: 2px; background: var(--gold, #725e2d); color: var(--white, #fdfcf9); font: 600 13px/1.65 Poppins, Arial, sans-serif; letter-spacing: .03em; cursor: pointer; transition: background .22s ease, transform .22s cubic-bezier(.22,1,.36,1); } .ds-btn-primary:hover { background: var(--gold-dark, #5f4e26); transform: translateY(-2px); } .ds-btn-primary:focus-visible { outline: 2px solid #fdfcf9; outline-offset: 2px; box-shadow: 0 0 0 5px #725e2d; } .ds-btn-primary:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Night Ink Button",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "A grounded action for light and brass surfaces.",
+      "html": "<button class=\"ds-btn-dark\">TALK TO OUR TEAM</button>",
+      "css": ".ds-btn-dark { min-height: 50px; padding: 12px 25px; border: 1px solid transparent; border-radius: 2px; background: var(--ink, #231f20); color: var(--white, #fdfcf9); font: 600 13px/1.65 Poppins, Arial, sans-serif; letter-spacing: .03em; cursor: pointer; transition: background .22s ease, transform .22s cubic-bezier(.22,1,.36,1); } .ds-btn-dark:hover { background: #383234; transform: translateY(-2px); } .ds-btn-dark:focus-visible { outline: 2px solid #fdfcf9; outline-offset: 2px; box-shadow: 0 0 0 5px #725e2d; } .ds-btn-dark:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "A quieter action that preserves the page surface.",
+      "html": "<button class=\"ds-btn-outline\">EXPLORE CATERING</button>",
+      "css": ".ds-btn-outline { min-height: 50px; padding: 12px 25px; border: 1px solid var(--ink, #231f20); border-radius: 2px; background: transparent; color: var(--ink, #231f20); font: 600 13px/1.65 Poppins, Arial, sans-serif; letter-spacing: .03em; cursor: pointer; transition: color .22s ease, background .22s ease, transform .22s cubic-bezier(.22,1,.36,1); } .ds-btn-outline:hover { background: var(--ink, #231f20); color: var(--white, #fdfcf9); transform: translateY(-2px); } .ds-btn-outline:focus-visible { outline: 2px solid #fdfcf9; outline-offset: 2px; box-shadow: 0 0 0 5px #725e2d; }"
+    },
+    {
+      "name": "Contact Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A labeled, square field for enquiry forms.",
+      "html": "<label class=\"ds-field\"><span>FULL NAME</span><input type=\"text\" placeholder=\"Your name\"></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 7px; color: var(--muted, #6f6a62); font: 600 11px/1.4 Poppins, Arial, sans-serif; letter-spacing: .06em; } .ds-field input { min-height: 52px; padding: 12px 14px; border: 1px solid var(--line, #dcd5c8); border-radius: 0; background: var(--white, #fdfcf9); color: var(--ink, #231f20); font: 400 16px/1.65 Poppins, Arial, sans-serif; } .ds-field input:focus-visible { outline: 2px solid #fdfcf9; outline-offset: 2px; border-color: var(--gold, #725e2d); box-shadow: 0 0 0 5px #725e2d; }"
+    },
+    {
+      "name": "Primary Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "A restrained horizontal navigation with one-pixel active signals.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-active\" href=\"#\">Home</a><a href=\"#\">Hotels</a><a href=\"#\">Catering</a><a href=\"#\">Contact</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 34px; padding: 24px; background: var(--ink, #231f20); } .ds-nav a { position: relative; padding: 8px 0; color: var(--white, #fdfcf9); text-decoration: none; font: 500 12px/1.6 Poppins, Arial, sans-serif; letter-spacing: .045em; } .ds-nav a::after { content: ''; position: absolute; inset: auto 0 0; height: 1px; background: currentColor; transform: scaleX(0); transition: transform .22s ease; } .ds-nav a:hover::after, .ds-nav a.ds-active::after { transform: scaleX(1); } .ds-nav a:focus-visible { outline: 2px solid #fdfcf9; outline-offset: 2px; box-shadow: 0 0 0 5px #725e2d; }"
+    },
+    {
+      "name": "Availability Panel",
+      "kind": "custom",
+      "refersTo": "availability-panel",
+      "description": "The signature bridge from brand storytelling to a practical room enquiry.",
+      "html": "<form class=\"ds-availability\"><label><span>ARRIVAL</span><input type=\"date\"></label><label><span>ROOM</span><select><option>King room</option><option>Triple room</option></select></label><button>SEARCH <span aria-hidden=\"true\">→</span></button></form>",
+      "css": ".ds-availability { display: grid; grid-template-columns: 1fr 1fr auto; align-items: end; gap: 0; padding: 26px 28px; background: var(--white, #fdfcf9); box-shadow: 0 24px 70px rgba(35,31,32,.13); color: var(--ink, #231f20); font-family: Poppins, Arial, sans-serif; } .ds-availability label { display: flex; flex-direction: column; gap: 7px; padding: 0 16px; border-inline-start: 1px solid var(--line, #dcd5c8); color: var(--muted, #6f6a62); font-size: 11px; font-weight: 600; letter-spacing: .06em; } .ds-availability input, .ds-availability select { height: 48px; border: 0; border-bottom: 1px solid var(--line, #dcd5c8); background: var(--white, #fdfcf9); color: var(--ink, #231f20); font: 400 13px/1.6 Poppins, Arial, sans-serif; } .ds-availability button { min-height: 52px; padding: 12px 22px; border: 0; border-radius: 2px; background: var(--gold, #725e2d); color: var(--white, #fdfcf9); font-weight: 600; cursor: pointer; transition: transform .22s cubic-bezier(.22,1,.36,1); } .ds-availability button:hover { transform: translateY(-2px); } .ds-availability :focus-visible { outline: 2px solid #fdfcf9; outline-offset: 2px; box-shadow: 0 0 0 5px #725e2d; }"
+    },
+    {
+      "name": "Featured Hotel Plane",
+      "kind": "card",
+      "refersTo": "featured-hotel-plane",
+      "description": "A sharp, image-led property feature with no independent shadow.",
+      "html": "<article class=\"ds-hotel\"><img class=\"ds-photo\" src=\"assets/images/ramada-lobby.jpeg\" alt=\"Warm contemporary lobby at Ramada by Wyndham Makkah Zad AlRawda\"><div class=\"ds-copy\"><small>MAKKAH · SAUDI ARABIA</small><h3>Ramada by Wyndham<br>Makkah Zad AlRawda</h3><p>Welcoming rooms and practical group-friendly facilities.</p><a href=\"#\">VIEW HOTEL</a></div></article>",
+      "css": ".ds-hotel { display: grid; grid-template-columns: 1.3fr .7fr; min-height: 360px; background: var(--ink, #231f20); color: var(--white, #fdfcf9); font-family: Poppins, Arial, sans-serif; } .ds-photo { width: 100%; height: 100%; min-height: 360px; object-fit: cover; } .ds-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 46px; } .ds-copy small { color: #c9b875; font-size: 11px; letter-spacing: .08em; } .ds-copy h3 { margin: 22px 0 18px; font-size: 31px; font-weight: 300; line-height: 1.08; letter-spacing: -.04em; } .ds-copy p { color: rgba(255,255,255,.65); font-size: 14px; line-height: 1.65; } .ds-copy a { margin-top: 16px; padding: 12px 20px; border-radius: 2px; background: var(--gold, #725e2d); color: var(--white, #fdfcf9); text-decoration: none; font-size: 12px; font-weight: 600; } .ds-copy a:hover { background: var(--gold-dark, #5f4e26); } .ds-copy a:focus-visible { outline: 2px solid #fdfcf9; outline-offset: 2px; box-shadow: 0 0 0 5px #725e2d; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Golden Welcome",
+    "overview": "The system should feel like entering a well-kept hospitality space after a long journey: calm enough to lower uncertainty, precise enough to establish trust, and warm enough to feel personally received. Large, decisive photography establishes place and service. Dark ink surfaces create composure. Brass appears as a measured signal of attention, not as decorative luxury. The visual voice is quiet, refined, and service-led. It rejects mass-market booking density, flashy resort spectacle, and generic beige luxury templates. Spacious pacing, strong photographic planes, exact alignments, and direct contact paths make the experience dignified without becoming distant. Layout rhythm alternates immersive full-width moments with tightly controlled content grids. Mobile is not a compressed desktop. It prioritizes the language switch, clear touch targets, direct contact, and readable Arabic or English content. Motion is responsive and measured, with reveal choreography used only to clarify reading order.",
+    "keyCharacteristics": [
+      "Image-led hospitality with one dominant idea per fold.",
+      "Restrained brass used as a trust and action signal.",
+      "Tinted light and dark neutrals that feel warm, never clinical.",
+      "Flat architectural surfaces with selective ambient lift.",
+      "Equal English LTR and Arabic RTL experiences.",
+      "Precise, calm, tactile controls with visible feedback."
+    ],
+    "rules": [
+      { "name": "The Brass Is a Signal Rule", "body": "Heritage Brass marks action, trust, or brand authorship. Never spread it across large decorative surfaces merely to imply luxury.", "section": "colors" },
+      { "name": "The Linen Canvas Rule", "body": "Default light surfaces use Ivory Linen. Service White appears only when its increased clarity has a functional purpose.", "section": "colors" },
+      { "name": "The Status Means Status Rule", "body": "Available Green and Unavailable Russet are reserved for availability and form feedback. Never use them as decorative palette colors.", "section": "colors" },
+      { "name": "The Corporate Sans Rule", "body": "Poppins is a brand asset, not a default. Use weight and scale contrast inside the family instead of adding a fashionable display serif.", "section": "typography" },
+      { "name": "The Equal Reading Rule", "body": "Arabic is never a translated afterthought. Reset letter spacing, allow a more generous line height, and test the full hierarchy in RTL.", "section": "typography" },
+      { "name": "The Label Rationing Rule", "body": "Small tracked kickers orient the visitor only when context is otherwise unclear. Repeating them above every heading is forbidden.", "section": "typography" },
+      { "name": "The Flat Until Functional Rule", "body": "Surfaces remain flat unless elevation communicates overlap, persistence, or immediate conversion priority.", "section": "elevation" },
+      { "name": "The Ambient Shadow Rule", "body": "Shadows must be broad and low-contrast. If an edge looks outlined by shadow, the blur is too small or the opacity is too high.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do lead hotel and catering pages with approved, high-resolution photography that establishes place and service.",
+      "Do use Heritage Brass for actions, authorship, and fine emphasis while keeping Night Ink and Ivory Linen dominant.",
+      "Do preserve the complete YG Hotels emblem and logotype at its approved proportions.",
+      "Do keep touch targets at least 44px by 44px, fields at least 48px high, and body copy at least 16px.",
+      "Do use full RTL layout behavior for Arabic, including navigation order, alignment, and directional cues.",
+      "Do respect reduced-motion preferences and keep all essential information available without hover or animation.",
+      "Do use broad ambient shadows only for overlap, persistence, or conversion priority."
+    ],
+    "donts": [
+      "Don't imitate mass-market booking portals built around price competition, crowded filters, ratings, and urgency tactics.",
+      "Don't use flashy resort or nightlife styling that feels loud, indulgent, or disconnected from the purpose of travel to Makkah.",
+      "Don't fall into generic beige luxury-hotel templates that rely on predictable layouts, empty superlatives, and interchangeable imagery.",
+      "Don't imply complex booking or payment experiences outside the agreed scope.",
+      "Don't use decorative cultural motifs without restraint or functional meaning.",
+      "Don't use gradient text, decorative glassmorphism, colored side-stripe borders, or nested cards.",
+      "Don't repeat small uppercase tracked labels above every section heading.",
+      "Don't use rounded app-style cards or large rounded icon tiles as shorthand for hospitality.",
+      "Don't animate layout properties, use bounce easing, or allow motion to delay access to content."
+    ]
+  }
+}
